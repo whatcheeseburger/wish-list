@@ -58,7 +58,7 @@ header {
 }
 .centered-header {
     width: 100%;
-    max-width: 600px;
+    max-width: 1440px;
     height: 100%;
     display: flex;
     flex-direction: row;
@@ -78,7 +78,7 @@ header {
 }
 main {
     width: 100%;
-    max-width: 600px;
+    max-width: 1440px;
     display: flex;
     flex-direction: column;
     flex-grow: 100;

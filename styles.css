@@ -44,6 +44,8 @@ header {
     align-items: center;
     box-shadow: 0 3px 40px rgba(0,0,0,0.3);
     z-index: 1;
+    position: sticky;
+    top: 0;
 }
 .ico-wrapper {
     height: 100%;

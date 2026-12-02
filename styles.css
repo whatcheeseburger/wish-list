@@ -22,14 +22,15 @@
     justify-content: flex-start;
     align-items: center;
     min-height: 100dvh;
+    margin: auto;
 }
 .header-pfp, .github-logo {
     border-radius: 6px;
     height: 100%;
     aspect-ratio: 1/1;
     box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
-    margin: auto;
     display: inline-block;
+    margin: auto;
 }
 .github-logo {
     background-color: black;
@@ -49,10 +50,11 @@ header {
 }
 .ico-wrapper {
     height: 100%;
-    width: auto;
     margin: 0;
     display: inline-flex;
+    width: auto;
     padding-right: 8px;
+    min-width: 0;
 }
 .ico-wrapper a {
     display: block;

@@ -184,12 +184,12 @@ h2 {
     background-size: 700px;
     background-position-x: -175px;
 }
-#s77258 {
-    background-image: url("resources/2026-08-23_F1_Academy_STP_2812.jpg");
+/*#s77258 {
+    background-image: REMOVED;
     background-repeat: no-repeat;
     background-size: 700px;
     background-position: -215px -60px;
-}
+}*/
 @media (prefers-color-scheme: light) {
     .root {
         background-color: #f5f5f5;
